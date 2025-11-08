@@ -1,7 +1,7 @@
 # cobia-ai-executive-assistant
 
 # 🧠 Cobia – AI Executive Assistant  
-*Built during the Duke AI Hackathon*
+*Built via vibe coding during the Duke AI Hackathon*
 
 ---
 
